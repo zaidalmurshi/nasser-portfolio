@@ -23,3 +23,4 @@
 * **`android-cli-pipeline`**: أتمتة بناء وتوقيع تطبيقات أندرويد من سطر الأوامر (`aapt2`, `javac`/`kotlinc`, `d8`, `apksigner`).
 * **`siem-log-simulator`**: سكربت لتوليد سجلات أمنية مصطنعة لاختبار قواعد الكشف وتحليل الأداء.
 * **`telegram-ops-bot`**: بوت تيليجرام مربوط بلوحة تحكم Flask محلية.
+# gitignore
