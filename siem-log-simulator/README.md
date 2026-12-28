@@ -1,7 +1,6 @@
 # siem-log-simulator
 
-أداة خفيفة بلغة Python لتوليد سجلات أمنية مصطنعة (`synthetic JSON logs`) لاختبار قواعد الكشف وتحليل زمن الفرز في بيئات SIEM.
+Synthetic JSON security log generator for testing SIEM detection rules and triage speed.
 
-## التشغيل
-```bash
+## Usage
 python3 simulator.py --count 25 --out synthetic_events.json
