@@ -27,6 +27,9 @@
 | [`siem-rule-checker`](siem-rule-checker/) | Python, JSON | فاحص قواعد كشف يطبّق تنبيهات على مخرجات `siem-log-simulator`. |
 | [`termux-sec-audit`](termux-sec-audit/) | Python, Regex | أداة فحص استباقية لرصد الملفات والأسرار الحساسة قبل `git commit`. |
 
+## مشاريع مستقلة مرتبطة
+* **[Alqlah](https://github.com/zaidalmurshi/Alqlah)** — نظام محاسبي وأرشيف سندات مبني بـ Python/Flask وSQLite لإدارة الطلبات والأقمشة وأجور العمال والطباعة (مستودع مستقل).
+
 ---
 
 ## المهارات والبيئة التقنية
